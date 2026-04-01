@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HALR Contracting</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>HALR Contracting</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Reliable. Professional. Built to Last.</h2>
+    <p>Your trusted contracting partner.</p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>HALR Contracting delivers high-quality construction and renovation services with precision and reliability.</p>
+</section>
+
+<section id="services">
+    <h2>Services</h2>
+    <ul>
+        <li>Framing</li>
+        <li>Drywall</li>
+        <li>Renovations</li>
+        <li>General Contracting</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Our Work</h2>
+    <p>Photos coming soon.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <p>Phone: (XXX) XXX-XXXX</p>
+</section>
+
+<footer>
+    <p>© 2026 HALR Contracting</p>
+</footer>
+
+</body>
+</html>
